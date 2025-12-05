@@ -1,0 +1,5 @@
+﻿  Main.cpp
+C:\homework\grafika\projekat\KlimaUredjaj\Main.cpp(331,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  Util.cpp
+  Generating Code...
+  KlimaUredjaj.vcxproj -> C:\homework\grafika\projekat\KlimaUredjaj\x64\Debug\KlimaUredjaj.exe
